@@ -1,0 +1,5 @@
+bin/
+obj/
+*.exe.WebView2/
+.vs/
+.DS_Store
